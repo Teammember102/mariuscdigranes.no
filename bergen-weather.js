@@ -110,10 +110,8 @@
     if(!upcoming.length)throw new Error("Varslet er utløpt");
     const group=document.createElement("div");group.className="bergen-weather-group";
     upcoming.forEach((row,index)=>group.append(createHour(row,index)));
-    const duplicate=group.cloneNode(true);
-    duplicate.setAttribute("aria-hidden","true");
-    duplicate.querySelectorAll("[aria-label]").forEach(el=>el.removeAttribute("aria-label"));
-    track.replaceChildren(group,duplicate);
+    // Render the forecast only once; it must end at the final shown hour.
+    track.replaceChildren(group);
     viewport.scrollLeft=0;
     widthOfSet=group.getBoundingClientRect().width;
     // "Checked" is the actual scheduled server refresh time, never the page load.
@@ -210,8 +208,11 @@
     const elapsed=Math.min(60,timestamp-(lastFrame||timestamp));
     lastFrame=timestamp;
     if(widthOfSet&&!document.hidden&&!prefersReduced.matches&&!hovered&&!focused&&!pointerActive&&timestamp>pauseUntil){
-      viewport.scrollLeft+=elapsed*.085;
-      if(viewport.scrollLeft>=widthOfSet)viewport.scrollLeft-=widthOfSet;
+      const maxScroll=Math.max(0,viewport.scrollWidth-viewport.clientWidth);
+      // Stop at the end instead of wrapping back to "I DAG" after "I MORGEN".
+      if(viewport.scrollLeft<maxScroll-0.5){
+        viewport.scrollLeft=Math.min(maxScroll,viewport.scrollLeft+elapsed*.085);
+      }
     }
     requestAnimationFrame(animate);
   }
