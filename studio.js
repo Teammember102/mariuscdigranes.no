@@ -83,7 +83,16 @@
       line.style.transform = "scaleX(" + fraction + ")";
       runner.style.transform = "translate3d(" + x + "px,0,0)";
 
-      if (!reducedMotion.matches && Math.abs(window.scrollY - previousY) > 0.5) {
+      const scrollDelta = window.scrollY - previousY;
+      // Keep the running gait moving forward; flip only the figure's facing
+      // when the reader scrolls upward. Do not reverse its keyframe animation.
+      if (scrollDelta < -0.5) {
+        runner.classList.add("is-facing-left");
+      } else if (scrollDelta > 0.5) {
+        runner.classList.remove("is-facing-left");
+      }
+
+      if (!reducedMotion.matches && Math.abs(scrollDelta) > 0.5) {
         wrap.classList.add("is-scrolling");
         clearTimeout(stopTimer);
         stopTimer = setTimeout(() => wrap.classList.remove("is-scrolling"), 180);
