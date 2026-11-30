@@ -273,6 +273,10 @@ body { overflow-x:clip; }
   filter:drop-shadow(0 1px 1px rgba(2,37,140,.5));
 }
 .studio-reading-progress-runner svg{display:block;width:100%;height:100%;overflow:visible;}
+/* Flip the entire running figure (not the progress bar) when scrolling up.
+   Legs and arms keep their natural forward-running animation. */
+.studio-reading-progress-runner.is-facing-left svg{transform:scaleX(-1);}
+
 .studio-reading-progress-runner .runner-bounce{transform-origin:25px 32px;}
 .studio-reading-progress-runner .runner-arm,
 .studio-reading-progress-runner .runner-leg{transform-box:view-box;}
