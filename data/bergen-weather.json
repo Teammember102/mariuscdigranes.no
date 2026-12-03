@@ -1,200 +1,44 @@
 {
   "location": "Bergen, Norway",
   "source": "MET Norway Locationforecast 2.0",
-  "updatedAt": "2026-12-02T16:07:05.558409Z",
-  "checkedAt": "2026-12-02T16:07:05.558409Z",
-  "sourceExpires": "2026-12-02T16:38:14Z",
-  "lastModified": "Wed, 02 Dec 2026 16:07:07 GMT",
+  "updatedAt": "2026-12-03T18:09:58.840955Z",
+  "checkedAt": "2026-12-03T18:09:58.840955Z",
+  "sourceExpires": "2026-12-03T18:40:03Z",
+  "lastModified": "Thu, 03 Dec 2026 18:09:59 GMT",
   "hours": [
     {
-      "time": "2026-12-02T16:00:00Z",
-      "temperature": 6.5,
-      "rain": 0.2,
-      "symbol": "lightrainshowers_night"
-    },
-    {
-      "time": "2026-12-02T17:00:00Z",
-      "temperature": 6.4,
-      "rain": 0.0,
-      "symbol": "partlycloudy_night"
-    },
-    {
-      "time": "2026-12-02T18:00:00Z",
-      "temperature": 6.6,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-02T19:00:00Z",
-      "temperature": 6.5,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-02T20:00:00Z",
-      "temperature": 6.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-02T21:00:00Z",
-      "temperature": 6.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-02T22:00:00Z",
-      "temperature": 6.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-02T23:00:00Z",
-      "temperature": 6.6,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T00:00:00Z",
-      "temperature": 7.0,
-      "rain": 0.1,
-      "symbol": "lightrainshowers_night"
-    },
-    {
-      "time": "2026-12-03T01:00:00Z",
-      "temperature": 7.2,
-      "rain": 0.0,
-      "symbol": "partlycloudy_night"
-    },
-    {
-      "time": "2026-12-03T02:00:00Z",
-      "temperature": 6.8,
-      "rain": 0.0,
-      "symbol": "partlycloudy_night"
-    },
-    {
-      "time": "2026-12-03T03:00:00Z",
-      "temperature": 6.7,
-      "rain": 0.0,
-      "symbol": "partlycloudy_night"
-    },
-    {
-      "time": "2026-12-03T04:00:00Z",
-      "temperature": 6.6,
-      "rain": 0.0,
-      "symbol": "partlycloudy_night"
-    },
-    {
-      "time": "2026-12-03T05:00:00Z",
-      "temperature": 6.8,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T06:00:00Z",
-      "temperature": 6.9,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T07:00:00Z",
-      "temperature": 7.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T08:00:00Z",
-      "temperature": 7.5,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T09:00:00Z",
-      "temperature": 7.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T10:00:00Z",
-      "temperature": 7.3,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T11:00:00Z",
-      "temperature": 7.3,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T12:00:00Z",
-      "temperature": 7.3,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T13:00:00Z",
-      "temperature": 7.4,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T14:00:00Z",
-      "temperature": 7.5,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T15:00:00Z",
-      "temperature": 7.6,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T16:00:00Z",
-      "temperature": 7.8,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-03T17:00:00Z",
-      "temperature": 8.0,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
       "time": "2026-12-03T18:00:00Z",
-      "temperature": 8.0,
+      "temperature": 8.3,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-03T19:00:00Z",
-      "temperature": 8.0,
+      "temperature": 8.3,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-03T20:00:00Z",
-      "temperature": 8.1,
+      "temperature": 8.5,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-03T21:00:00Z",
-      "temperature": 8.1,
+      "temperature": 8.3,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-03T22:00:00Z",
-      "temperature": 8.1,
+      "temperature": 8.2,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-03T23:00:00Z",
-      "temperature": 8.1,
+      "temperature": 8.2,
       "rain": 0.0,
       "symbol": "cloudy"
     },
@@ -218,81 +62,237 @@
     },
     {
       "time": "2026-12-04T03:00:00Z",
-      "temperature": 7.5,
+      "temperature": 7.6,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T04:00:00Z",
-      "temperature": 7.3,
+      "temperature": 7.6,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T05:00:00Z",
-      "temperature": 7.2,
+      "temperature": 7.6,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T06:00:00Z",
-      "temperature": 7.3,
+      "temperature": 7.7,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T07:00:00Z",
-      "temperature": 7.2,
+      "temperature": 7.7,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T08:00:00Z",
-      "temperature": 7.0,
+      "temperature": 7.8,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T09:00:00Z",
-      "temperature": 6.6,
+      "temperature": 7.8,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T10:00:00Z",
-      "temperature": 6.7,
+      "temperature": 7.8,
       "rain": 0.0,
-      "symbol": "partlycloudy_day"
+      "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T11:00:00Z",
-      "temperature": 6.8,
+      "temperature": 7.9,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T12:00:00Z",
-      "temperature": 7.0,
+      "temperature": 8.0,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T13:00:00Z",
-      "temperature": 6.9,
+      "temperature": 8.0,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T14:00:00Z",
-      "temperature": 6.9,
+      "temperature": 7.8,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-04T15:00:00Z",
-      "temperature": 6.7,
+      "temperature": 7.6,
       "rain": 0.0,
       "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T16:00:00Z",
+      "temperature": 7.3,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T17:00:00Z",
+      "temperature": 6.8,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T18:00:00Z",
+      "temperature": 6.6,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T19:00:00Z",
+      "temperature": 6.5,
+      "rain": 0.0,
+      "symbol": "partlycloudy_night"
+    },
+    {
+      "time": "2026-12-04T20:00:00Z",
+      "temperature": 6.2,
+      "rain": 0.0,
+      "symbol": "partlycloudy_night"
+    },
+    {
+      "time": "2026-12-04T21:00:00Z",
+      "temperature": 6.2,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T22:00:00Z",
+      "temperature": 6.3,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-04T23:00:00Z",
+      "temperature": 6.2,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-05T00:00:00Z",
+      "temperature": 6.3,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-05T01:00:00Z",
+      "temperature": 6.5,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
+      "time": "2026-12-05T02:00:00Z",
+      "temperature": 6.6,
+      "rain": 0.1,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T03:00:00Z",
+      "temperature": 6.7,
+      "rain": 0.3,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T04:00:00Z",
+      "temperature": 6.9,
+      "rain": 0.5,
+      "symbol": "rain"
+    },
+    {
+      "time": "2026-12-05T05:00:00Z",
+      "temperature": 7.1,
+      "rain": 0.3,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T06:00:00Z",
+      "temperature": 7.4,
+      "rain": 0.3,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T07:00:00Z",
+      "temperature": 7.8,
+      "rain": 0.4,
+      "symbol": "rain"
+    },
+    {
+      "time": "2026-12-05T08:00:00Z",
+      "temperature": 7.9,
+      "rain": 0.2,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T09:00:00Z",
+      "temperature": 8.7,
+      "rain": 0.3,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-05T10:00:00Z",
+      "temperature": 8.8,
+      "rain": 0.5,
+      "symbol": "rain"
+    },
+    {
+      "time": "2026-12-05T11:00:00Z",
+      "temperature": 9.1,
+      "rain": 0.7,
+      "symbol": "rain"
+    },
+    {
+      "time": "2026-12-05T12:00:00Z",
+      "temperature": 9.1,
+      "rain": 1.4,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-05T13:00:00Z",
+      "temperature": 9.2,
+      "rain": 1.6,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-05T14:00:00Z",
+      "temperature": 9.5,
+      "rain": 2.9,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-05T15:00:00Z",
+      "temperature": 9.5,
+      "rain": 3.6,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-05T16:00:00Z",
+      "temperature": 9.5,
+      "rain": 2.5,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-05T17:00:00Z",
+      "temperature": 9.2,
+      "rain": 1.2,
+      "symbol": "heavyrain"
     }
   ]
 }
