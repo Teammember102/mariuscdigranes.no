@@ -1,20 +1,17 @@
-/* Temporary preview gate for portfolio projects.
-   This browser-only code is for convenience, NOT secure access control:
-   GitHub Pages HTML remains public and visible in source. */
+/* Temporary access gate for Sparkit only.
+   A client-side passcode is a convenience barrier, not secure access control.
+   Anyone with the public source may discover the passcode and page content. */
 (() => {
   "use strict";
+  // Only Sparkit is locked; other portfolio projects remain public.
   const projectFiles = Object.freeze({
-    "snapseek.html": "SnapSeek",
-    "skredvett.html": "Skredvett",
-    "jobbportalen.html": "Jobbportalen"
+    "sparkit.html": "Sparkit"
   });
   const projectKeys = Object.freeze({
-    snapseek: "SnapSeek",
-    skredvett: "Skredvett",
-    jobbportalen: "Jobbportalen"
+    sparkit: "Sparkit"
   });
-  const ACCESS_KEY = "meg-portfolio-preview-2026";
-  const PREVIEW_CODE = "MEG2027";
+  const ACCESS_KEY = "meg-sparkit-preview-2026";
+  const PREVIEW_CODE = "meg2027";
   const unlocked = () => {
     try { return sessionStorage.getItem(ACCESS_KEY) === "yes"; }
     catch (_) { return false; }
@@ -61,7 +58,7 @@
   }
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (input.value.trim().toUpperCase() !== PREVIEW_CODE) {
+    if (input.value.trim().toLowerCase() !== PREVIEW_CODE) {
       error.hidden = false;
       input.focus();
       return;
