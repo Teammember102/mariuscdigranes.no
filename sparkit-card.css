@@ -1,6 +1,6 @@
 /* Sparkit portfolio listing artwork: typographic concept teaser, not a screenshot. */
 /* Slightly looser letter spacing makes the project title easier to read. */
-.studio-project[href="sparkit.html"] h3{letter-spacing:-.022em;}
+.studio-project[href="sparkit.html"] h3{letter-spacing:.018em;}
 
 .studio-project-media--sparkit{background:#DDE7FF;isolation:isolate;padding:clamp(28px,4vw,60px);}
 .studio-project-media--sparkit::before{content:"";position:absolute;right:-14%;top:-29%;width:58%;aspect-ratio:1;border:clamp(16px,3vw,38px) solid #F6D76B;border-radius:50%;opacity:.95;transform:rotate(26deg);z-index:-1;}
@@ -8,8 +8,8 @@
 .studio-project:hover .sparkit-card-poster{transform:rotate(0deg) translateY(-7px);box-shadow:18px 22px 0 rgba(20,23,29,.1);}
 .sparkit-card-eyebrow{display:flex;justify-content:space-between;align-items:start;gap:10px;border-bottom:1px solid rgba(255,255,255,.42);padding-bottom:13px;font-size:clamp(.55rem,.7vw,.73rem);font-weight:760;letter-spacing:.1em;}
 .sparkit-card-eyebrow b{font-size:clamp(1.2rem,2vw,2.5rem);line-height:1;color:#F6D76B;}
-.sparkit-card-wordmark{font-size:clamp(2.8rem,5.8vw,7.4rem);font-weight:850;letter-spacing:-.038em;line-height:.98;white-space:nowrap;padding-block:clamp(22px,3vw,48px);}
-.sparkit-card-wordmark em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.025em;color:#F6D76B;}
+.sparkit-card-wordmark{font-size:clamp(2.8rem,5.8vw,7.4rem);font-weight:850;letter-spacing:0;line-height:1.02;white-space:nowrap;padding-block:clamp(22px,3vw,48px);}
+.sparkit-card-wordmark em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0;color:#F6D76B;}
 .sparkit-card-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(5px,1.3vw,13px);padding-top:13px;border-top:1px solid rgba(255,255,255,.43);}
 .sparkit-card-flow span{font-size:clamp(.5rem,.75vw,.72rem);color:#F6D76B;display:flex;flex-direction:column;gap:7px;}
 .sparkit-card-flow strong{font-size:clamp(.7rem,1.05vw,1.05rem);font-weight:770;letter-spacing:-.025em;color:#FAFAF7;}
