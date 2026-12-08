@@ -35,12 +35,23 @@
 }
 /* Size against the actual title column, not the entire viewport:
    the narrow desktop grid previously clipped the end of "Jobbportalen". */
+/* Give the long title room instead of cutting it off at the narrow left column.
+   The card remains two columns on desktop and stacks naturally on mobile. */
+.studio-project[href="jobbportalen.html"]{
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+}
 .studio-project[href="jobbportalen.html"] .studio-project-intro{
   container-type:inline-size;
 }
 .studio-project[href="jobbportalen.html"] h3{
-  font-size:clamp(1.35rem,3vw,3.4rem); /* fallback */
-  font-size:clamp(1.35rem,10.5cqi,3.8rem);
-  letter-spacing:-.052em;
+  font-size:clamp(1.3rem,3.5vw,3.5rem); /* fallback in browsers without cqi */
+  font-size:clamp(1.3rem,10cqi,3.5rem);
+  letter-spacing:-.04em;
   white-space:nowrap;
+}
+@media(max-width:700px){
+  .studio-project[href="jobbportalen.html"]{
+    display:flex;
+    flex-direction:column;
+  }
 }
