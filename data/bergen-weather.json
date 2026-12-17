@@ -1,106 +1,76 @@
 {
   "location": "Bergen, Norway",
   "source": "MET Norway Locationforecast 2.0",
-  "updatedAt": "2026-12-17T00:05:02.385365Z",
-  "checkedAt": "2026-12-17T00:05:02.385365Z",
-  "sourceExpires": "2026-12-17T00:35:05Z",
-  "lastModified": "Thu, 17 Dec 2026 00:05:02 GMT",
+  "updatedAt": "2026-12-17T05:52:04.027685Z",
+  "checkedAt": "2026-12-17T05:52:04.027685Z",
+  "sourceExpires": "2026-12-17T06:22:29Z",
+  "lastModified": "Thu, 17 Dec 2026 05:52:04 GMT",
   "hours": [
     {
-      "time": "2026-12-17T00:00:00Z",
-      "temperature": 4.9,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-17T01:00:00Z",
-      "temperature": 5.0,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-17T02:00:00Z",
-      "temperature": 5.1,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-17T03:00:00Z",
-      "temperature": 5.1,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-17T04:00:00Z",
-      "temperature": 5.1,
-      "rain": 0.2,
-      "symbol": "lightrain"
-    },
-    {
       "time": "2026-12-17T05:00:00Z",
-      "temperature": 5.0,
-      "rain": 0.2,
-      "symbol": "lightrain"
+      "temperature": 5.8,
+      "rain": 0.0,
+      "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T06:00:00Z",
-      "temperature": 5.0,
-      "rain": 0.2,
-      "symbol": "lightrainshowers_night"
+      "temperature": 5.9,
+      "rain": 0.0,
+      "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T07:00:00Z",
-      "temperature": 5.0,
-      "rain": 0.2,
-      "symbol": "lightrain"
+      "temperature": 5.7,
+      "rain": 0.0,
+      "symbol": "partlycloudy_night"
     },
     {
       "time": "2026-12-17T08:00:00Z",
-      "temperature": 4.9,
-      "rain": 0.2,
-      "symbol": "lightrain"
+      "temperature": 5.6,
+      "rain": 0.0,
+      "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T09:00:00Z",
-      "temperature": 5.1,
-      "rain": 0.2,
+      "temperature": 5.6,
+      "rain": 0.1,
       "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T10:00:00Z",
-      "temperature": 5.2,
-      "rain": 0.2,
+      "temperature": 5.7,
+      "rain": 0.1,
       "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T11:00:00Z",
-      "temperature": 5.3,
-      "rain": 0.2,
-      "symbol": "lightrainshowers_day"
+      "temperature": 5.7,
+      "rain": 0.1,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T12:00:00Z",
-      "temperature": 5.8,
+      "temperature": 5.9,
       "rain": 0.2,
       "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T13:00:00Z",
-      "temperature": 5.9,
-      "rain": 0.6,
-      "symbol": "rain"
+      "temperature": 5.8,
+      "rain": 0.4,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T14:00:00Z",
-      "temperature": 6.0,
-      "rain": 0.0,
-      "symbol": "cloudy"
+      "temperature": 5.8,
+      "rain": 0.2,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T15:00:00Z",
-      "temperature": 6.0,
-      "rain": 0.0,
-      "symbol": "cloudy"
+      "temperature": 5.8,
+      "rain": 0.1,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T16:00:00Z",
@@ -110,91 +80,91 @@
     },
     {
       "time": "2026-12-17T17:00:00Z",
-      "temperature": 6.0,
+      "temperature": 6.1,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T18:00:00Z",
-      "temperature": 5.9,
+      "temperature": 6.0,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T19:00:00Z",
-      "temperature": 6.2,
+      "temperature": 6.0,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T20:00:00Z",
       "temperature": 6.2,
-      "rain": 0.0,
-      "symbol": "cloudy"
+      "rain": 0.4,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-17T21:00:00Z",
-      "temperature": 6.3,
+      "temperature": 6.2,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T22:00:00Z",
-      "temperature": 6.7,
+      "temperature": 6.5,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-17T23:00:00Z",
-      "temperature": 6.9,
+      "temperature": 6.7,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T00:00:00Z",
-      "temperature": 7.0,
+      "temperature": 6.8,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T01:00:00Z",
-      "temperature": 7.0,
+      "temperature": 6.9,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T02:00:00Z",
-      "temperature": 7.1,
-      "rain": 0.0,
-      "symbol": "cloudy"
-    },
-    {
-      "time": "2026-12-18T03:00:00Z",
       "temperature": 7.0,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
+      "time": "2026-12-18T03:00:00Z",
+      "temperature": 7.1,
+      "rain": 0.0,
+      "symbol": "cloudy"
+    },
+    {
       "time": "2026-12-18T04:00:00Z",
-      "temperature": 7.2,
+      "temperature": 7.4,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T05:00:00Z",
-      "temperature": 7.2,
+      "temperature": 7.5,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T06:00:00Z",
-      "temperature": 7.1,
+      "temperature": 7.5,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T07:00:00Z",
-      "temperature": 7.1,
+      "temperature": 7.4,
       "rain": 0.0,
       "symbol": "cloudy"
     },
@@ -206,13 +176,13 @@
     },
     {
       "time": "2026-12-18T09:00:00Z",
-      "temperature": 7.2,
+      "temperature": 7.3,
       "rain": 0.0,
       "symbol": "partlycloudy_day"
     },
     {
       "time": "2026-12-18T10:00:00Z",
-      "temperature": 7.0,
+      "temperature": 7.3,
       "rain": 0.0,
       "symbol": "partlycloudy_day"
     },
@@ -220,7 +190,7 @@
       "time": "2026-12-18T11:00:00Z",
       "temperature": 7.3,
       "rain": 0.0,
-      "symbol": "cloudy"
+      "symbol": "partlycloudy_day"
     },
     {
       "time": "2026-12-18T12:00:00Z",
@@ -230,7 +200,7 @@
     },
     {
       "time": "2026-12-18T13:00:00Z",
-      "temperature": 7.7,
+      "temperature": 7.4,
       "rain": 0.0,
       "symbol": "cloudy"
     },
@@ -242,57 +212,87 @@
     },
     {
       "time": "2026-12-18T15:00:00Z",
-      "temperature": 7.6,
+      "temperature": 7.9,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T16:00:00Z",
-      "temperature": 7.9,
+      "temperature": 8.1,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T17:00:00Z",
-      "temperature": 7.8,
+      "temperature": 8.3,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T18:00:00Z",
-      "temperature": 8.2,
+      "temperature": 8.3,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T19:00:00Z",
-      "temperature": 8.0,
+      "temperature": 8.6,
       "rain": 0.0,
       "symbol": "cloudy"
     },
     {
       "time": "2026-12-18T20:00:00Z",
-      "temperature": 7.9,
-      "rain": 0.0,
-      "symbol": "cloudy"
+      "temperature": 8.6,
+      "rain": 0.1,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-18T21:00:00Z",
-      "temperature": 7.9,
-      "rain": 0.0,
-      "symbol": "cloudy"
+      "temperature": 7.7,
+      "rain": 0.2,
+      "symbol": "lightrain"
     },
     {
       "time": "2026-12-18T22:00:00Z",
-      "temperature": 7.6,
+      "temperature": 7.7,
       "rain": 0.2,
       "symbol": "lightrain"
     },
     {
       "time": "2026-12-18T23:00:00Z",
       "temperature": 7.6,
-      "rain": 0.4,
+      "rain": 1.1,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-19T00:00:00Z",
+      "temperature": 7.4,
+      "rain": 1.2,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-19T01:00:00Z",
+      "temperature": 7.2,
+      "rain": 1.1,
+      "symbol": "heavyrain"
+    },
+    {
+      "time": "2026-12-19T02:00:00Z",
+      "temperature": 7.3,
+      "rain": 0.6,
       "symbol": "rain"
+    },
+    {
+      "time": "2026-12-19T03:00:00Z",
+      "temperature": 7.1,
+      "rain": 0.2,
+      "symbol": "lightrain"
+    },
+    {
+      "time": "2026-12-19T04:00:00Z",
+      "temperature": 7.3,
+      "rain": 0.2,
+      "symbol": "lightrainshowers_night"
     }
   ]
 }
